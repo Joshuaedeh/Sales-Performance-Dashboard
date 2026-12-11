@@ -71,7 +71,7 @@ The dataset was prepared for analysis through the following processes:
 
 ## Dashboard Preview
 
-![Sales Performance Dashboard](screenshots/sales-dashboard.png)
+![Sales Performance Dashboard](screenshots/Sales-Dashboard.png)
 
 ## Download the Excel Workbook
 
